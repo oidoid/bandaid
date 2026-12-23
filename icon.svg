@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- sized so that, once rotated, the ends and corners land on whole units. -->
+  <rect x="-1.75" y="11.05" width="35.5" height="9.9" rx="4.95" fill="#d98f5a" transform="rotate(45 16 16)"/>
+  <g transform="rotate(-45 16 16)">
+    <rect x="-1.75" y="11.05" width="35.5" height="9.9" rx="4.95" fill="#e8a673"/>
+    <rect x="9.636" y="11.05" width="12.728" height="9.9" fill="#f9dcc0"/>
+  </g>
+</svg>
