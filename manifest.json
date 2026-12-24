@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "Bandaid",
+  "name": "bandaid",
   "description": "Makes the next and previous media keys work on Bandcamp and starts albums at track 1.",
   "version": "0.1.0",
   "icons": {

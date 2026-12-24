@@ -1,4 +1,4 @@
-# <img src="icon.svg" alt="" width="32" height="32"> Bandaid
+# <img src="icon.svg" alt="" width="32" height="32"> bandaid
 
 [![Sponsor oidoid](https://img.shields.io/badge/Sponsor-oidoid-ea4aaa?logo=githubsponsors)](https://github.com/sponsors/oidoid)
 
@@ -11,16 +11,16 @@ A Chromium extension that makes the next and previous media keys work on `*.band
 
 ## Install
 
-Bandaid isn't in the Chrome Web Store, so you install it from a folder.
+bandaid isn't in the Chrome Web Store, so you install it from a folder.
 
-1. [Download Bandaid](https://github.com/oidoid/bandaid/archive/refs/heads/main.zip) and unzip it somewhere you'll keep it. The extension stops working if the folder moves or is deleted.
+1. [Download bandaid](https://github.com/oidoid/bandaid/archive/refs/heads/main.zip) and unzip it somewhere you'll keep it. The extension stops working if the folder moves or is deleted.
 2. Open `chrome://extensions` and turn on Developer Mode in the top right.
 3. Pick Load Unpacked and pick the unzipped folder, the one with `manifest.json` in it.
 4. Reload any open Bandcamp pages, play something, and press next.
 
-It doesn't update itself. To update, download it again, replace the folder's files, and press Bandaid's reload button in `chrome://extensions`.
+It doesn't update itself. To update, download it again, replace the folder's files, and press bandaid's reload button in `chrome://extensions`.
 
-Bandaid is free. If it helps you, consider [sponsoring oidoid](https://github.com/sponsors/oidoid).
+bandaid is free. If it helps you, consider [sponsoring oidoid](https://github.com/sponsors/oidoid).
 
 ## Copyright and License
 
