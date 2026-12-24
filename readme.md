@@ -2,7 +2,7 @@
 
 [![Sponsor oidoid](https://img.shields.io/badge/Sponsor-oidoid-ea4aaa?logo=githubsponsors)](https://github.com/sponsors/oidoid)
 
-A Chromium extension that makes the next and previous media keys work on `*.bandcamp.com`.
+A Chromium extension that makes the next and previous media keys work on `*.bandcamp.com`, and starts albums at track 1.
 
 ## Limits
 
